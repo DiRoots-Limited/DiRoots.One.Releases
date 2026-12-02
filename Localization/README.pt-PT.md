@@ -1,9 +1,9 @@
 <!-- SHORT_DESCRIPTION_START -->
-Ferramentas de produtividade para Autodesk Revit para gestão de dados, filtragem, verificação de modelos, produção de desenhos, nuvens de pontos e muito mais.
+Ferramentas de produtividade para Autodesk Revit que facilitam a gestão de dados, a filtragem de elementos, a verificação de modelos, a produção de desenhos e o trabalho com nuvens de pontos.
 <!-- SHORT_DESCRIPTION_END -->
 O DiRootsOne é um pacote único de aplicações que reúne 13 complementos para Autodesk Revit, concebidos para ajudar profissionais de BIM a trabalhar mais depressa, reduzir tarefas repetitivas e melhorar os fluxos de trabalho de modelação e documentação.
 
-Com uma interoperabilidade perfeita entre as ferramentas DiRoots, o DiRootsOne ajuda a gerir os dados do modelo, filtrar e inspecionar elementos, automatizar a produção de desenhos, trabalhar com nuvens de pontos e simplificar as tarefas diárias no Revit.
+Graças à integração entre as ferramentas DiRoots, o DiRootsOne ajuda a gerir os dados do modelo, filtrar e inspecionar elementos, automatizar a produção de desenhos, trabalhar com nuvens de pontos e simplificar as tarefas diárias no Revit.
 
 ### Ferramentas incluídas no pacote DiRootsOne
 - SheetLink
@@ -13,7 +13,7 @@ Exporte os dados do seu modelo do Revit (por categorias, elementos e tabelas) pa
 Faça a gestão das famílias do Revit (mude-lhes o nome, adicione prefixos e sufixos e guarde-as de forma organizada) e dos conjuntos de trabalho (altere-os por categoria ou crie as suas próprias regras).
 
 - OneFilter
-Encontre e aplique cores rapidamente às famílias nos modelos do Revit. Pesquise por categoria, nome e valor do parâmetro. Encontre elementos nas áreas, massas, divisões, espaços e zonas.
+Encontre e aplique cores rapidamente às famílias nos modelos do Revit. Pesquise por categoria, pelo nome do parâmetro e pelo respetivo valor. Encontre elementos nas áreas, massas, divisões, espaços e zonas.
 
 - TableGen
 Importe as suas folhas de cálculo para o Revit como vistas de legenda, vistas de tabela e vistas de desenho. Colabore com utilizadores que não usam o Revit e traga as suas tabelas do Excel para o Revit.
@@ -31,10 +31,10 @@ Faça a gestão dos parâmetros do Revit em projetos e famílias. Crie parâmetr
 Complemento do Autodesk Revit que aumenta a produtividade ao trabalhar com nuvens de pontos.
 
 - QuickViews
-Complemento para Autodesk Revit que permite criar facilmente vistas de elevação/corte interiores e chamadas de detalhe a partir de divisões/espaços.
+Complemento para Autodesk Revit que permite criar facilmente vistas de elevação e de corte interiores, bem como vistas de chamada de detalhe, a partir de divisões e espaços.
 
 - OneParameter
-Plugin para o Autodesk Revit que permite editar em massa, num único clique, os valores dos parâmetros de instância/tipo do modelo do Revit.
+Complemento para Autodesk Revit que permite editar em massa, com um único clique, os valores dos parâmetros de instância e de tipo.
 
 - SectionBoxer
 Crie rapidamente uma caixa de corte a partir dos elementos selecionados, com uma margem e, opcionalmente, numa nova vista, para os inspecionar ou manipular melhor de forma isolada.
