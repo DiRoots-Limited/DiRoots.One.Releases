@@ -169,6 +169,8 @@ Update Behavior controls how imported views are refreshed when the source Excel 
 
   When Data only is selected in the Style Mapping Settings window, the context menu shows Update (Data only) and Recreate, and the Batch Actions dropdown shows Update Views (Data only) and Recreate Views.
 
+**Update timing example.** In one TableGen test on Revit 2026.5, we timed updates to 30 views from Apply to the success message. Across seven matched workbook variants, Data only averaged **1 minute 50 seconds**, compared with **7 minutes 59 seconds** for Recreate view. Data only was about **4× faster in this test**. Update times can vary by project and workbook.
+
 ![TableGen Recreate View](../../../assets\images\TableGen\TG-280-RecreateView.png)
 <sub>Note: the version on the image may not reflect the latest version of TableGen/DiRootsOne.</sub>
 
