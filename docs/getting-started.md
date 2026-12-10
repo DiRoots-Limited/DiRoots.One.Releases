@@ -72,7 +72,7 @@ This method is for IT administrators deploying DiRootsOne to multiple computers.
 
 ## Language
 
-DiRootsOne is available in Chinese (Simplified), Chinese (Traditional), Czech, English (UK), English (US), French, German, Italian, Japanese, Korean, Polish, Portuguese (Brazil), Portuguese (Portugal), Russian and Spanish. In Revit, open **Options** and select the **DiRoots** tab.
+DiRootsOne is available in all Revit languages: English (US), English (UK), Chinese (Simplified), Chinese (Traditional), Czech, French, German, Italian, Japanese, Korean, Polish, Portuguese (Brazil), Portuguese (Portugal), Russian and Spanish. To change the language, go to File > Options > DiRoots and choose the language.
 
 ## Uninstall
 
