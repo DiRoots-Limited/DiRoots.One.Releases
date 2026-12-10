@@ -114,7 +114,7 @@ Select the Families in linked models checkbox, next to the Preferences button, t
 - By default, the families of each linked model are exported to a subfolder named after the linked model, even if you choose another repository or folder for the row.
 - A Location shown in red is too long: the full path of the family file is longer than the 259 characters Windows allows, so the file cannot be saved. Choose a shorter location for that row.
 
-If two families would be saved to the same file, a message lists them and asks whether to continue. Only the last of them is kept.
+If two families would be saved to the same file, a message lists them and asks whether to continue. If you continue, they are exported under separate filenames.
 
 If some families are skipped or cannot be written, a message lists them when the export finishes.
 
@@ -135,7 +135,7 @@ If the location already holds a family file saved in a newer Revit version, Fami
 
 If several families would be saved to the same path, FamilyReviser asks before it exports them under separate filenames.
 
-When FamilyReviser renames a family this way, it saves a small `.fr-alias.json` file next to it. Keep the two files together, so that the Import tab loads the family under its original name.
+Next to a renamed family you will also see a file whose name ends in `.fr-alias.json`. If you move or copy the family, take that file with it, so that the Import tab still loads the family under its original name.
 
 ![FamilyReviser set the repository](../../../assets\images\FamilyReviser\FR-Ex-Export.gif)
 

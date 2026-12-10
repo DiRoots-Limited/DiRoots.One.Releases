@@ -147,7 +147,7 @@ Steps:
 
 The pane has two parts. **In View** holds what applies to the active view. **Whole Model** holds what applies to every view.
 
-![Point Cloud Manager pane](../../../assets/images/PointKit/PointCloudManager-Pane.png)  
+![Point Cloud Manager pane](../../../assets/images/PointKit/PointCloudManager-Pane.png){: width="420" }  
 <sub>Note: the version on the image may not reflect the [latest version of PointKit/DiRootsOne](https://diroots.com/revit-plugins/dirootsone/).</sub>
 
 ### In View
