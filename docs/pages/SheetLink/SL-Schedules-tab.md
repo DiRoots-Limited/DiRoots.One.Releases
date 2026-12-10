@@ -73,7 +73,7 @@ Read-only parameters are displayed in red.
 
 Click to preview and edit the sheet before exporting it. Reset Values in the Preview tab discards your edits and reloads the sheet. Click Update Model in the Preview tab to write the edited values directly to the Revit model, without exporting to Excel first.
 
-To continue a number pattern, type 1 and 3 in two cells below each other, select both, and drag the fill handle down to get 5, 7, 9.
+In the preview, select two or more cells and drag the fill handle to continue their number pattern. For example, type 1 and 3 in two cells, one below the other, select both and drag down to get 5, 7, 9.
 
 ![SheetLink Preview](../../../assets\images\SheetLink\SH-Sc-Preview.gif)  
 <sub>Note: the version on the image may not reflect the [latest version of SheetLink/DiRootsOne](https://diroots.com/revit-plugins/dirootsone/).</sub>
