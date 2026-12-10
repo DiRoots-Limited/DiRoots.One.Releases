@@ -133,7 +133,7 @@ Points alone can be saved as .pts, .xyz or .dxf. When **Export Mesh** is selecte
 
 ## Point Cloud Manager
 
-Filter the point clouds in your project by level range and boundary. This feature is available for Premium users only. It works in project models only. Point clouds in linked models are not supported.
+Filter the point clouds in your project by level range and boundary. It works in project models only. Point clouds in linked models are not supported.
 
 Steps:
 
