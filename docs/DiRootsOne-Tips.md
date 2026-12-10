@@ -55,12 +55,16 @@ DiRootsOne plugins allow you to work with Revit while keeping the plugin window 
 
 Mouse over the edges of the window and click and drag to extend or reduce the window. Note that, there is a limit to how much you can reduce the window, to ensure that all the information in the window is displayed.
 
+Most windows remember their size and position, and most tables remember the column widths and column order you set.
+
 ![DiRoots-Tips resize window](../assets\images\Tips\DO-Resize-window.gif)  
 <sub>Note: the version on the image may not reflect the [latest version of DiRootsOne Package](https://diroots.com/revit-plugins/dirootsone/).</sub>
 
 ## Sort Columns
 
 Click on the column header and sort it by number or alphabetically. 
+
+To go back to the default column widths of a table, right-click a column header and choose **Reset column widths**.
 
 ![DiRoots-Tips sort columns](../assets\images\Tips\DO-SortColumns.gif)  
 <sub>Note: the version on the image may not reflect the [latest version of DiRootsOne Package](https://diroots.com/revit-plugins/dirootsone/).</sub>

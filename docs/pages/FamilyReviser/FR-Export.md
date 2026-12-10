@@ -75,7 +75,7 @@ Select one or more repositories and click the Remove repository button. Then con
 
 ### Delete Backup Families
 
-Select the Delete Backup Families checkbox to delete Revit's numbered backup files (for example, Door.0001.rfa) in the export folder and its zBackup folder when you export. If the checkbox is cleared, the numbered backup files are moved to the zBackup folder instead.
+Select the Delete Backup Families checkbox to delete the numbered backup files (for example, Door.0001.rfa) of each family you overwrite, in the export folder and its zBackup folder. If the checkbox is cleared, they are moved to the zBackup folder instead.
 
 ![FamilyReviser delete backup families](../../../assets\images\FamilyReviser\FR-Ex-DeleteBackup.png)
 
@@ -130,6 +130,12 @@ Once you have chosen the categories, configured the repositories and locations a
 In Revit 2027, a warning that the feature might crash Revit is shown first. Click Yes to continue.
 
 The families will be exported to the selected location.
+
+If the location already holds a family file saved in a newer Revit version, FamilyReviser keeps that file and adds your Revit year to the name of the exported file, for example `Door (Revit 2026).rfa`. The message at the end lists the renamed files.
+
+If several families would be saved to the same path, FamilyReviser asks before it exports them under separate filenames.
+
+When FamilyReviser renames a family this way, it saves a small `.fr-alias.json` file next to it. Keep the two files together, so that the Import tab loads the family under its original name.
 
 ![FamilyReviser set the repository](../../../assets\images\FamilyReviser\FR-Ex-Export.gif)
 

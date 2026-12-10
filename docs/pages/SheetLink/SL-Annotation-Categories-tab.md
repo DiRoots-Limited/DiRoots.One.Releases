@@ -147,6 +147,9 @@ Select the Reset Values button to clean all the parameters available and selecte
 ### Preview/Edit
 
 Click to preview and to edit the sheet before exporting. Reset Values in the Preview tab discards your edits and reloads the sheet. Click Update Model in the Preview tab to write the edited values directly to the Revit model, without exporting to Excel first.
+
+To continue a number pattern, type 1 and 3 in two cells below each other, select both, and drag the fill handle down to get 5, 7, 9.
+
 ![SheetLink Reset Values](../../../assets\images\SheetLink\SH-ac-Preview.gif)  
 <sub>Note: the version on the image may not reflect the [latest version of SheetLink/DiRootsOne](https://diroots.com/revit-plugins/dirootsone/).</sub>
 

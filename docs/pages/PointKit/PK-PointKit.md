@@ -13,6 +13,8 @@ nav_sections:
     anchor: import-ascii-point-cloud-file
   - title: "Export"
     anchor: export
+  - title: "Point Cloud Manager"
+    anchor: point-cloud-manager
 ---
 
 <span id="pointkit"></span>
@@ -124,10 +126,55 @@ Steps:
 5. Click **Export** and choose where to save the file.
 
 {: .note }
-Points alone can be saved as .pts, .xyz or .dxf. When **Export Mesh** is selected, the file is saved as .dxf.
+Points alone can be saved as .pts, .xyz or .dxf. When **Export Mesh** is selected, the file is saved as .dxf. DXF files are in meters, at the point cloud's position in the model. PointKit skips the mesh for a flat or nearly flat point cloud, so also select **Export Points** to keep the points.
 
 ![PointKit export](../../../assets\images\PointKit\PK-Export.gif)  
 <sub>Note: the version on the image may not reflect the [latest version of PointKit/DiRootsOne](https://diroots.com/revit-plugins/dirootsone/).</sub>
+
+## Point Cloud Manager
+
+Filter the point clouds in your project by level range and boundary. This feature is available for Premium users only. It works in project models only. Point clouds in linked models are not supported.
+
+Steps:
+
+1. Open a view that shows the point cloud.
+2. On the **DiRootsOne** tab, click **Point Cloud Manager** to show the pane.
+3. Optional: under **Levels**, click the space between two Building Story levels to limit the height.
+4. At the top of the pane, click **New** and drag a rectangle around the area you want to work in.
+
+![Point Cloud Manager: draw a boundary around part of the point cloud](../../../assets/images/PointKit/PointCloudManager-NewBoundary.gif)  
+<sub>Note: the version on the image may not reflect the [latest version of PointKit/DiRootsOne](https://diroots.com/revit-plugins/dirootsone/).</sub>
+
+The pane has two parts. **In View** holds what applies to the active view. **Whole Model** holds what applies to every view.
+
+![Point Cloud Manager pane](../../../assets/images/PointKit/PointCloudManager-Pane.png)  
+<sub>Note: the version on the image may not reflect the [latest version of PointKit/DiRootsOne](https://diroots.com/revit-plugins/dirootsone/).</sub>
+
+### In View
+
+- **Clouds**: click the eye to show or hide a point cloud in the active view. Right-click a cloud for **Select**, **Isolate in View**, **Zoom to cloud**, **Show/Hide** and **Export visible points…**.
+- **Display Settings**: set **Color**, **Halftone** and **Point size**. **Color** offers **No override** (the scan's own colors), **By levels** (one color per Building Story level, from blue at the bottom to red at the top), **By scan**, **Intensity** and **Normals**. **Halftone** fades the points. Some color modes lock **Point size**, and its tooltip says why. If a view template controls the point cloud colors, change them in the template.
+- **Presets**: click **+** to save the cloud visibility and display settings. Click a preset to restore them.
+
+### Whole Model
+
+- **Levels**: click the space between two Building Story levels, or drag over several spaces. Shift+click another space to extend the range, and click a single selected space again to clear it. Use **Top** and **Bottom** at the bottom of the pane to move a limit. A grayed space between levels has no points inside the active boundary.
+- **Boundaries**: click **New** at the top of the pane and drag a rectangle in a plan, section, elevation or orthographic 3D view. While you draw, the active boundary is taken off so you can see the points around it, and the level range stays. A rectangle with no points in that range is saved grayed out. Click a boundary to apply it, and click it again to clear it. Right-click it to **Rename**, **Duplicate** or **Delete** it. Click **Redraw** to narrow a boundary you drew. To include points outside it, use **New**.
+- **Batch**: click **Batch** at the top of the pane to open **From scope boxes**, choose the scope boxes, take the height from each scope box or leave it unbounded, and click **Create**.
+- **Presets**: click **+** to save the levels and boundary.
+
+To overwrite a preset with what is shown now, click **Save** on its row. Right-click a preset to **Rename** or **Delete** it.
+
+Boundaries and presets are saved in the model, so your team gets them when you synchronize. In a workshared model, you cannot change one that another user is editing.
+
+### Toolbar
+
+Use **Undo** and **Redo** for filter and display changes. Use Revit's undo for cloud visibility changes. **Reset all** clears the filter and the pane's undo history, shows every point cloud and resets the display in the active view. **Show/Hide all** shows or hides every point cloud in the active view.
+
+In a plan with an underlay, Revit may show a point cloud uncut when no filtered points lie between the plan's **Bottom** and **Cut plane**. The cloud is then grayed in the pane, which says why. Remove the underlay or hide the cloud.
+
+{: .note }
+To use a keyboard shortcut, search for **New Boundary** in Revit's **Keyboard Shortcuts** dialog.
 
 ---
  
@@ -135,4 +182,4 @@ If you want to find out more about PointKit and explore detailed tutorials on ho
  
 [DiRoots Channel](https://www.youtube.com/@DiRootsNews){: .btn .btn-di-orange }
 
-<sub>Point cloud in the animations: "LiDAR point-cloud: George IV Bridge, National Library of Scotland", University of Edinburgh and National Library of Scotland, [doi.org/10.34812/6ch4-rp49](https://doi.org/10.34812/6ch4-rp49), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changed: thinned, rotated, recentred, cropped, recoloured, heights shifted and converted for PointKit.</sub>
+<sub>Point cloud in the animations, except under Point Cloud Manager: "LiDAR point-cloud: George IV Bridge, National Library of Scotland", University of Edinburgh and National Library of Scotland, [doi.org/10.34812/6ch4-rp49](https://doi.org/10.34812/6ch4-rp49), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changed: thinned, rotated, recentred, cropped, recoloured, heights shifted and converted for PointKit.</sub>

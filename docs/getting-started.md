@@ -67,12 +67,12 @@ This method is for IT administrators deploying DiRootsOne to multiple computers.
 - Exclude specific Revit versions.
 
 ```cmd
-<installer-name>.exe /i // /qn accept_eula=1 checkbox2018="" checkbox2019="" checkbox2020=""
+<installer-name>.exe /i // /qn accept_eula=1 checkbox2022="" checkbox2023=""
 ```
 
 ## Language
 
-DiRootsOne is available in English (US), English (UK), French, German, Portuguese, Spanish and Simplified Chinese. Set the language in the Options dialog of Revit.
+DiRootsOne is available in Chinese (Simplified), Chinese (Traditional), Czech, English (UK), English (US), French, German, Italian, Japanese, Korean, Polish, Portuguese (Brazil), Portuguese (Portugal), Russian and Spanish. In Revit, open **Options** and select the **DiRoots** tab.
 
 ## Uninstall
 
