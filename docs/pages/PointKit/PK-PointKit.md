@@ -142,12 +142,12 @@ Steps:
 3. Optional: under **Levels**, click the space between two Building Story levels to limit the height.
 4. At the top of the pane, click **New** and drag a rectangle around the area you want to work in.
 
-![Point Cloud Manager: draw a boundary around part of the point cloud](../../../assets/images/PointKit/PointCloudManager-NewBoundary.gif)  
+![PointKit Point Cloud Manager draw a boundary around part of the point cloud](../../../assets/images/PointKit/PK-PointCloudManager-NewBoundary.gif)  
 <sub>Note: the version on the image may not reflect the [latest version of PointKit/DiRootsOne](https://diroots.com/revit-plugins/dirootsone/).</sub>
 
 The pane has two parts. **In View** holds what applies to the active view. **Whole Model** holds what applies to every view.
 
-![Point Cloud Manager pane](../../../assets/images/PointKit/PointCloudManager-Pane.png){: width="420" }  
+![PointKit Point Cloud Manager pane](../../../assets/images/PointKit/PK-PointCloudManager-Pane.png){: width="420" }  
 <sub>Note: the version on the image may not reflect the [latest version of PointKit/DiRootsOne](https://diroots.com/revit-plugins/dirootsone/).</sub>
 
 ### In View
