@@ -131,9 +131,9 @@ In Revit 2027, a warning that the feature might crash Revit is shown first. Clic
 
 The families will be exported to the selected location.
 
-If the location already holds a family file saved in a newer Revit version, FamilyReviser keeps that file and adds your Revit year to the name of the exported file, for example `Door (Revit 2026).rfa`. The message at the end lists the renamed files.
+If the location already holds a family file saved in a newer Revit version, FamilyReviser keeps that file and adds your Revit year to the name of the exported file, for example Door (Revit 2026).rfa. The message at the end lists the renamed files.
 
-Next to a renamed family you will also see a file whose name ends in `.fr-alias.json`. If you move or copy the family, take that file with it, so that the Import tab still loads the family under its original name.
+Next to a renamed family you will also see a file whose name ends in .fr-alias.json. If you move or copy the family, take that file with it, so that the Import tab still loads the family under its original name.
 
 ![FamilyReviser set the repository](../../../assets\images\FamilyReviser\FR-Ex-Export.gif)
 

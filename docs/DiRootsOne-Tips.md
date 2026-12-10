@@ -64,7 +64,7 @@ Most windows remember their size and position, and most tables remember the colu
 
 Click on the column header and sort it by number or alphabetically. 
 
-To go back to the default column widths of a table, right-click a column header and choose **Reset column widths**.
+To go back to the default column widths of a table, right-click a column header and choose Reset column widths.
 
 ![DiRoots-Tips sort columns](../assets\images\Tips\DO-SortColumns.gif)  
 <sub>Note: the version on the image may not reflect the [latest version of DiRootsOne Package](https://diroots.com/revit-plugins/dirootsone/).</sub>
