@@ -1,0 +1,44 @@
+# Availability-only diagnostic. Prints no credential values, requests no App token,
+# performs no checkout and makes no changes to documentation or repository settings.
+name: Check documentation preview configuration
+
+on:
+  pull_request:
+    branches: [master]
+    paths: ['.github/workflows/check-docs-preview-config.yml']
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  check-configuration:
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    steps:
+      - name: Report configuration availability without values
+        shell: python
+        env:
+          APP_ID_VARIABLE: ${{ vars.DOCS_PREVIEW_APP_ID }}
+          APP_ID_SECRET: ${{ secrets.DOCS_PREVIEW_APP_ID }}
+          APP_PRIVATE_KEY: ${{ secrets.DOCS_PREVIEW_APP_PRIVATE_KEY }}
+        run: |
+          import os
+
+          checks = [
+              ('DOCS_PREVIEW_APP_ID as Actions variable', bool(os.environ.get('APP_ID_VARIABLE'))),
+              ('DOCS_PREVIEW_APP_ID as Actions secret', bool(os.environ.get('APP_ID_SECRET'))),
+              ('DOCS_PREVIEW_APP_PRIVATE_KEY as Actions secret', bool(os.environ.get('APP_PRIVATE_KEY'))),
+          ]
+          lines = ['## Documentation preview configuration', '']
+          for name, available in checks:
+              line = f"{name}: {'AVAILABLE' if available else 'MISSING'}"
+              print(line)
+              lines.append('- ' + line)
+          lines.extend(['', 'This checks availability in this run only. It does not show values, identify their settings scope, validate credentials or verify App access.'])
+          if not checks[0][1] and checks[1][1]:
+              lines.extend(['', 'The publisher reads the App ID from vars.DOCS_PREVIEW_APP_ID, but this run finds it only as a secret. Check the caller mapping or configuration.'])
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as summary:
+              summary.write('\n'.join(lines) + '\n')
+          if not checks[0][1] or not checks[2][1]:
+              raise SystemExit('Required publisher configuration is missing in this run. No credential values were displayed.')
