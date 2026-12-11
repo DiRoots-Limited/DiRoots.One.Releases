@@ -12,6 +12,8 @@ permalink: /
 
 DiRootsOne includes multiple Autodesk Revit Plugins to boost your productivity. DiRootsOne allows seamless interoperability between our plugins, opening doors to new workflows and ways to get your job done faster and better.
 
+> **Documentation preview test:** This temporary note identifies the test version of this page.
+
 ## Core Features
 
 - Export your Revit model data to Excel and Google Sheets. Edit the data and import it back to update the model.
