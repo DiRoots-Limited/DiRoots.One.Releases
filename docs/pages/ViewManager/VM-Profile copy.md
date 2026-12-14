@@ -32,6 +32,7 @@ nav_sections:
 The following settings are saved in the profiles.
 
 - The selected parameters that are displayed as columns in the Views table (e.g., Referencing Sheet, Title on Sheet, View Template, etc.).
+- The column widths of the Views table.
 
 ## Creating Profiles
 

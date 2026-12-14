@@ -68,7 +68,7 @@ Select one or more repositories and click the Remove Repository button. Then, co
 
 ### Delete Backup Families
 
-Select the Delete Backup Families checkbox to delete Revit's numbered backup files (for example, Door.0001.rfa) in the export folder and its zBackup folder when you export. If the checkbox is cleared, the numbered backup files are moved to the zBackup folder instead.
+Select the Delete Backup Families checkbox to delete the numbered backup files (for example, Door.0001.rfa) of each family you overwrite when you export, in the export folder and its zBackup folder. If the checkbox is cleared, they are moved to the zBackup folder instead.
 
 ![FamilyReviser delete backup families](../../../assets\images\FamilyReviser\FR-Im-DeleteBackup.png)
 

@@ -11,6 +11,8 @@ nav_sections:
     anchor: import-ascii-point-cloud-file
   - title: "Export"
     anchor: export
+  - title: "Point Cloud Manager"
+    anchor: point-cloud-manager
 permalink: /docs/pointkit-user-guide
 redirect_to: /docs/pages/PointKit/PK-PointKit.html
 search_exclude: true
